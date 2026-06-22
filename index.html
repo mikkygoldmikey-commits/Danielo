@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daniel O. Joy · Author Marketing</title>
+    
+    <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>" />
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAA7AAAAOwBeYxvZQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAHDSURBVFiF7Zc9T1tRFIaXQKRAQkRKFClIkSJFpEiRIkVKFClSpEiRIkWKFClSQEqR4g8QKb5QhI5QkSIFFClSpAhEipACFClS0FIJ0VgWbsLhXjjHnHPv537zrpnMs2bWrHn3nj0L/ysoKCgo+GeYrWjAnWXbPboG/JpADOBjAEPkIkl6BVgC+tPhO+AWOG/wr5QY6HthAPOA5pKRF/E2BPpYyP8WzwC4Is/iRcIE0AiCmi1o24/AVcKcAlyW7APcIBF4A1yQ04DTerLGgU4TgA/5vgJuSVo/uCJ5aR2rF7jO4HHqK47Pyn8Ezv9m7w3wTn4OLHokb8POUQNsA0NJ7yZgYF52FJ8By/5bJm0jIE/9jIE1wL1uyRvgHbDQFU8L91kKzCPQAvyP3Sb7WbV+cNEk+SvQjMCBe2x+BzbNcsIl+10LPI9gR/CeCcBUJv+11T1E+PVsgvZnwCw6uyP4OXALrHv9d78wCLiUu5bkzzayW0IWclmDS3y5jD2Q5L1ET0OC8ymfxR4dvi7CVS/oNsl7uN3mW/AYUMpdyu6QwH28SfASwTWl/4E5gTcJbsviHJgscB1BAHjqgfnPAUOCJ0nnyvs3KwzLkP6FgSvJ7o1sxbAdFVhhU1BQUFDwL/gN6mftF25uTacAAAAASUVORK5CYII=" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #ffffff;
+            line-height: 1.6;
+            padding: 2rem 1.5rem;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+            background: #0a0a0a;
+        }
+
+        /* ===== FULLY ANIMATED BACKGROUND ===== */
+        .bg-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -2;
+            background: #0a0a0a;
+            overflow: hidden;
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+            animation: orbFloat 25s ease-in-out infinite alternate;
+        }
+
+        .orb-1 {
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(42, 122, 255, 0.15), transparent 70%);
+            top: -10%;
+            left: -10%;
+            animation-duration: 28s;
+            animation-delay: 0s;
+        }
+        .orb-2 {
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(26, 90, 192, 0.12), transparent 70%);
+            bottom: -10%;
+            right: -10%;
+            animation-duration: 22s;
+            animation-delay: -5s;
+        }
+        .orb-3 {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(74, 138, 255, 0.08), transparent 70%);
+            top: 40%;
+            left: 50%;
+            animation-duration: 30s;
+            animation-delay: -10s;
+        }
+        .orb-4 {
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(42, 122, 255, 0.06), transparent 70%);
+            top: 60%;
+            left: 20%;
+            animation-duration: 20s;
+            animation-delay: -15s;
+        }
+        .orb-5 {
+            width: 450px;
+            height: 450px;
+            background: radial-gradient(circle, rgba(26, 90, 192, 0.08), transparent 70%);
+            top: 10%;
+            right: 20%;
+            animation-duration: 26s;
+            animation-delay: -8s;
+        }
+
+        @keyframes orbFloat {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+            25% {
+                transform: translate(80px, -60px) scale(1.1);
+            }
+            50% {
+                transform: translate(-40px, 80px) scale(0.9);
+            }
+            75% {
+                transform: translate(60px, 40px) scale(1.05);
+            }
+            100% {
+                transform: translate(-60px, -80px) scale(1);
+            }
+        }
+
+        .grid-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            background-image: linear-gradient(rgba(42, 122, 255, 0.015) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(42, 122, 255, 0.015) 1px, transparent 1px);
+            background-size: 60px 60px;
+            animation: gridMove 40s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(60px, 60px);
+            }
+        }
+
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: rgba(42, 122, 255, 0.3);
+            border-radius: 50%;
+            animation: particleFloat linear infinite;
+        }
+        .particle:nth-child(1) {
+            left: 10%;
+            animation-duration: 18s;
+            animation-delay: 0s;
+            width: 4px;
+            height: 4px;
+            opacity: 0.4;
+        }
+        .particle:nth-child(2) {
+            left: 20%;
+            animation-duration: 22s;
+            animation-delay: 2s;
+            width: 2px;
+            height: 2px;
+            opacity: 0.3;
+        }
+        .particle:nth-child(3) {
+            left: 35%;
+            animation-duration: 20s;
+            animation-delay: 4s;
+            width: 5px;
+            height: 5px;
+            opacity: 0.2;
+        }
+        .particle:nth-child(4) {
+            left: 50%;
+            animation-duration: 25s;
+            animation-delay: 1s;
+            width: 3px;
+            height: 3px;
+            opacity: 0.35;
+        }
+        .particle:nth-child(5) {
+            left: 65%;
+            animation-duration: 19s;
+            animation-delay: 3s;
+            width: 2px;
+            height: 2px;
+            opacity: 0.25;
+        }
+        .particle:nth-child(6) {
+            left: 75%;
+            animation-duration: 23s;
+            animation-delay: 5s;
+            width: 4px;
+            height: 4px;
+            opacity: 0.3;
+        }
+        .particle:nth-child(7) {
+            left: 85%;
+            animation-duration: 21s;
+            animation-delay: 2s;
+            width: 3px;
+            height: 3px;
+            opacity: 0.2;
+        }
+        .particle:nth-child(8) {
+            left: 95%;
+            animation-duration: 26s;
+            animation-delay: 4s;
+            width: 2px;
+            height: 2px;
+            opacity: 0.35;
+        }
+
+        @keyframes particleFloat {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-10vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            background: rgba(13, 13, 13, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 2.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 8px 30px rgba(0, 0, 0, 0.6);
+            padding: 2.5rem 2rem;
+            border: 1px solid rgba(26, 42, 74, 0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border-radius: 2.6rem;
+            z-index: -1;
+            background: linear-gradient(45deg, transparent, rgba(42, 122, 255, 0.05), transparent, rgba(42, 122, 255, 0.05));
+            background-size: 300% 300%;
+            animation: borderGlow 8s ease-in-out infinite alternate;
+        }
+
+        @keyframes borderGlow {
+            0% {
+                background-position: 0% 50%;
+                opacity: 0.3;
+            }
+            50% {
+                opacity: 0.8;
+            }
+            100% {
+                background-position: 100% 50%;
+                opacity: 0.3;
+            }
+        }
+
+        /* ===== NAVIGATION ===== */
+        .navbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid rgba(26, 58, 106, 0.4);
+            position: relative;
+        }
+
+        .navbar::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(42, 122, 255, 0.3), transparent);
+            animation: navGlow 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes navGlow {
+            0% {
+                opacity: 0.3;
+                transform: scaleX(0.8);
+            }
+            100% {
+                opacity: 1;
+                transform: scaleX(1);
+            }
+        }
+
+        /* ===== LOGO ===== */
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .nav-logo:hover {
+            transform: scale(1.02);
+        }
+
+        .nav-logo .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #1a5ac0, #2a7aff);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: #ffffff;
+            box-shadow: 0 4px 20px rgba(42, 122, 255, 0.25);
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .nav-logo:hover .logo-icon {
+            box-shadow: 0 8px 40px rgba(42, 122, 255, 0.4);
+            transform: rotate(-5deg) scale(1.05);
+        }
+
+        .nav-logo .logo-text {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-logo .logo-text span {
+            color: #2a7aff;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #a0b8d0;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 0.4rem 0.2rem;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            letter-spacing: 0.3px;
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #2a7aff, #4a8aff);
+            transition: width 0.3s ease;
+        }
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+        .nav-links a:hover {
+            color: #4a8aff;
+        }
+        .nav-links a.active {
+            color: #4a8aff;
+        }
+
+        /* ===== HERO ===== */
+        .hero-section {
+            padding: 1rem 0 2rem 0;
+            margin-bottom: 2.5rem;
+            border-bottom: 2px solid rgba(26, 58, 106, 0.3);
+            position: relative;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60%;
+            height: 2px;
+            background: linear-gradient(90deg, rgba(42, 122, 255, 0.3), transparent);
+            animation: heroLine 6s ease-in-out infinite alternate;
+        }
+        @keyframes heroLine {
+            0% {
+                width: 20%;
+                opacity: 0.3;
+            }
+            100% {
+                width: 80%;
+                opacity: 0.8;
+            }
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 40px rgba(42, 122, 255, 0.06);
+            animation: fadeInUp 0.8s ease-out;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content .tagline {
+            font-size: 1.2rem;
+            color: #4a8aff;
+            background: rgba(13, 26, 46, 0.6);
+            backdrop-filter: blur(5px);
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 60px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            border: 2px solid rgba(26, 58, 106, 0.5);
+            animation: fadeInUp 0.8s ease-out 0.1s both;
+        }
+        .hero-content p {
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            color: #c0d0e0;
+            max-width: 600px;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        /* ===== ABOUT ===== */
+        .about-section {
+            margin: 1rem 0 3rem 0;
+        }
+        .about-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 3rem;
+            background: rgba(13, 13, 13, 0.5);
+            backdrop-filter: blur(5px);
+            border-radius: 1.8rem;
+            padding: 2.5rem;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            box-shadow: 0 4px 30px rgba(42, 122, 255, 0.04);
+            transition: all 0.4s ease;
+        }
+        .about-wrapper:hover {
+            border-color: rgba(42, 122, 255, 0.25);
+            box-shadow: 0 8px 50px rgba(42, 122, 255, 0.06);
+        }
+        .about-image {
+            flex-shrink: 0;
+            width: 240px;
+            height: 240px;
+            border-radius: 0.8rem;
+            background: #0d1a2e;
+            overflow: hidden;
+            border: 3px solid #2a7aff;
+            box-shadow: 0 8px 40px rgba(42, 122, 255, 0.12);
+            transition: all 0.4s ease;
+            animation: pulseGlow 4s ease-in-out infinite alternate;
+        }
+        @keyframes pulseGlow {
+            0% {
+                box-shadow: 0 8px 40px rgba(42, 122, 255, 0.08);
+                border-color: #2a7aff;
+            }
+            100% {
+                box-shadow: 0 8px 60px rgba(42, 122, 255, 0.2);
+                border-color: #4a8aff;
+            }
+        }
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .about-text {
+            flex: 1;
+            min-width: 250px;
+        }
+        .about-text h2 {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            border-left: 5px solid #2a7aff;
+            padding-left: 1.2rem;
+            transition: border-color 0.3s ease;
+        }
+        .about-wrapper:hover .about-text h2 {
+            border-color: #4a8aff;
+        }
+        .about-text p {
+            font-size: 1.05rem;
+            color: #c0d0e0;
+            margin-bottom: 0.8rem;
+        }
+        .about-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ===== SECTION TITLES ===== */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin: 3rem 0 2rem 0;
+            color: #ffffff;
+            border-left: 5px solid #2a7aff;
+            padding-left: 1.2rem;
+            transition: border-color 0.3s ease;
+        }
+        .section-title:hover {
+            border-color: #4a8aff;
+        }
+        .section-subtitle {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin: 2rem 0 1.2rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        .section-subtitle i {
+            color: #2a7aff;
+            font-size: 1.4rem;
+            animation: iconPulse 3s ease-in-out infinite;
+        }
+        @keyframes iconPulse {
+            0%,
+            100% {
+                opacity: 0.7;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+        }
+
+        /* ===== SERVICES - SQUARE CARDS ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.8rem;
+            margin-top: 0.5rem;
+        }
+        .service-card {
+            background: rgba(13, 13, 13, 0.6);
+            backdrop-filter: blur(5px);
+            border-radius: 1.2rem;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 380px;
+            position: relative;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 1.2rem;
+            background: linear-gradient(135deg, rgba(42, 122, 255, 0.02), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+        .service-card:hover::before {
+            opacity: 1;
+        }
+        .service-card:hover {
+            border-color: #2a7aff;
+            transform: translateY(-4px) scale(1.01);
+            box-shadow: 0 12px 50px rgba(42, 122, 255, 0.08);
+        }
+        .service-card .card-top {
+            padding: 1.8rem 1.8rem 0.8rem 1.8rem;
+            border-bottom: 2px solid rgba(26, 58, 106, 0.2);
+            flex-shrink: 0;
+        }
+        .service-card .card-top .service-header {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .service-card .card-top .service-header i {
+            font-size: 1.8rem;
+            color: #2a7aff;
+            width: 2.4rem;
+            text-shadow: 0 0 20px rgba(42, 122, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .service-card:hover .card-top .service-header i {
+            color: #4a8aff;
+            transform: scale(1.05);
+            text-shadow: 0 0 30px rgba(42, 122, 255, 0.2);
+        }
+        .service-card .card-top .service-header h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+        .service-card .card-top p {
+            color: #a0b8d0;
+            font-size: 0.92rem;
+            padding-left: 0.3rem;
+        }
+        .service-card .card-top .service-features {
+            margin-top: 0.6rem;
+            padding-left: 0.3rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 1.2rem;
+        }
+        .service-card .card-top .service-features span {
+            font-size: 0.85rem;
+            color: #c0d0e0;
+        }
+        .service-card .card-top .service-features i {
+            color: #2a7aff;
+            margin-right: 4px;
+            font-size: 0.8rem;
+        }
+        .service-card .card-bottom {
+            padding: 1rem 1.8rem 1.8rem 1.8rem;
+            background: rgba(8, 8, 8, 0.4);
+            flex: 1;
+            display: flex;
+            align-items: flex-end;
+        }
+        .service-card .card-bottom .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+            width: 100%;
+        }
+        .service-card .card-bottom .pricing-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.4rem 0.8rem;
+            background: rgba(13, 13, 13, 0.4);
+            border-radius: 0.6rem;
+            border: 2px solid rgba(26, 58, 106, 0.2);
+            transition: all 0.3s ease;
+        }
+        .service-card:hover .card-bottom .pricing-item {
+            border-color: rgba(42, 122, 255, 0.15);
+        }
+        .service-card .card-bottom .pricing-item .plan {
+            color: #ffffff;
+            font-size: 0.85rem;
+        }
+        .service-card .card-bottom .pricing-item .price {
+            color: #4a8aff;
+            font-weight: 600;
+            font-size: 0.85rem;
+            background: rgba(13, 13, 13, 0.4);
+            padding: 0.05rem 0.8rem;
+            border-radius: 60px;
+            border: 2px solid rgba(26, 58, 106, 0.2);
+            transition: all 0.3s ease;
+        }
+        .service-card:hover .card-bottom .pricing-item .price {
+            border-color: rgba(42, 122, 255, 0.2);
+            color: #7ab7ff;
+        }
+        .service-card .card-bottom .pricing-grid.single {
+            grid-template-columns: 1fr;
+        }
+
+        /* ===== PORTFOLIO SECTION ===== */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .portfolio-item {
+            background: rgba(13, 13, 13, 0.6);
+            backdrop-filter: blur(5px);
+            border-radius: 1.2rem;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .portfolio-item:hover {
+            border-color: #2a7aff;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 50px rgba(42, 122, 255, 0.08);
+        }
+
+        .portfolio-item .portfolio-header {
+            padding: 1.5rem 1.5rem 0.5rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 2px solid rgba(26, 58, 106, 0.15);
+        }
+
+        .portfolio-item .portfolio-header i {
+            font-size: 1.8rem;
+            color: #2a7aff;
+            width: 2.4rem;
+            transition: all 0.3s ease;
+        }
+
+        .portfolio-item:hover .portfolio-header i {
+            color: #4a8aff;
+            transform: scale(1.05);
+        }
+
+        .portfolio-item .portfolio-header h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .portfolio-item .portfolio-body {
+            padding: 1.2rem 1.5rem 1.5rem 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            min-height: 180px;
+        }
+
+        .portfolio-item .portfolio-body .soon-icon {
+            font-size: 2.5rem;
+            color: rgba(42, 122, 255, 0.2);
+            margin-bottom: 0.8rem;
+            animation: spin 6s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .portfolio-item .portfolio-body .soon-text {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #808080;
+            letter-spacing: 0.5px;
+        }
+
+        .portfolio-item .portfolio-body .soon-text span {
+            color: #4a8aff;
+            font-weight: 600;
+        }
+
+        .portfolio-item .portfolio-body .soon-sub {
+            font-size: 0.85rem;
+            color: #606060;
+            margin-top: 0.3rem;
+        }
+
+        .portfolio-item .portfolio-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: linear-gradient(135deg, #2a7aff, #1a5ac0);
+            color: #ffffff;
+            font-size: 0.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 0.25rem 0.9rem;
+            border-radius: 60px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 20px rgba(42, 122, 255, 0.2);
+            animation: badgePulse 2s ease-in-out infinite;
+            z-index: 2;
+            backdrop-filter: blur(5px);
+        }
+
+        @keyframes badgePulse {
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 4px 20px rgba(42, 122, 255, 0.2);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 4px 30px rgba(42, 122, 255, 0.4);
+            }
+        }
+
+        /* ===== BUNDLE PACKAGES ===== */
+        .bundle-section {
+            margin-top: 2rem;
+        }
+        .bundle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+        .bundle-card {
+            background: rgba(13, 13, 13, 0.6);
+            backdrop-filter: blur(5px);
+            border-radius: 1.8rem;
+            padding: 2rem 1.8rem;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .bundle-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #1a5ac0, #2a7aff, #4a8aff);
+            opacity: 0.6;
+            transition: all 0.4s ease;
+        }
+        .bundle-card:hover::before {
+            opacity: 1;
+            height: 6px;
+        }
+        .bundle-card:hover {
+            border-color: #2a7aff;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 50px rgba(42, 122, 255, 0.06);
+        }
+        .bundle-card .bundle-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 0.3rem;
+        }
+        .bundle-card .bundle-price-tag {
+            display: inline-block;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #4a8aff;
+            background: rgba(13, 13, 13, 0.4);
+            padding: 0.2rem 1.4rem;
+            border-radius: 60px;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            margin: 0.6rem 0 1rem 0;
+            transition: all 0.3s ease;
+        }
+        .bundle-card:hover .bundle-price-tag {
+            border-color: rgba(42, 122, 255, 0.2);
+            color: #7ab7ff;
+        }
+        .bundle-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .bundle-card ul li {
+            padding: 0.4rem 0;
+            padding-left: 1.6rem;
+            position: relative;
+            color: #c0d0e0;
+            font-size: 0.98rem;
+        }
+        .bundle-card ul li::before {
+            content: "◆";
+            color: #2a7aff;
+            position: absolute;
+            left: 0;
+            font-size: 0.8rem;
+            top: 0.6rem;
+            transition: color 0.3s ease;
+        }
+        .bundle-card:hover ul li::before {
+            color: #4a8aff;
+        }
+        .bundle-card .bundle-badge {
+            display: inline-block;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: #2a7aff;
+            color: #0a0a0a;
+            padding: 0.2rem 1rem;
+            border-radius: 60px;
+            font-weight: 700;
+            margin-top: 0.8rem;
+            transition: all 0.3s ease;
+        }
+        .bundle-card:hover .bundle-badge {
+            background: #4a8aff;
+            transform: scale(1.02);
+        }
+        .custom-note {
+            margin-top: 2rem;
+            font-size: 1rem;
+            color: #ffffff;
+            background: rgba(13, 13, 13, 0.4);
+            backdrop-filter: blur(5px);
+            padding: 0.8rem 1.8rem;
+            border-radius: 60px;
+            display: inline-block;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            transition: all 0.3s ease;
+        }
+        .custom-note:hover {
+            border-color: rgba(42, 122, 255, 0.2);
+        }
+
+        /* ===== CONTACT - WITH EMAIL REDIRECT ===== */
+        .contact-wrapper {
+            background: rgba(13, 13, 13, 0.5);
+            backdrop-filter: blur(5px);
+            border-radius: 1.8rem;
+            padding: 2.5rem;
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            margin-top: 1.5rem;
+            transition: all 0.4s ease;
+        }
+        .contact-wrapper:hover {
+            border-color: rgba(42, 122, 255, 0.15);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            max-width: 680px;
+        }
+
+        .contact-form .form-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+        }
+        .contact-form .form-row > * {
+            flex: 1 1 200px;
+        }
+
+        .contact-form label {
+            font-weight: 500;
+            color: #a0b8d0;
+            font-size: 0.95rem;
+            margin-bottom: 0.2rem;
+            display: block;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            background: rgba(13, 13, 13, 0.4);
+            border: 2px solid rgba(26, 58, 106, 0.3);
+            border-radius: 0.8rem;
+            padding: 0.8rem 1.2rem;
+            color: #ffffff;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #2a7aff;
+            box-shadow: 0 0 0 4px rgba(42, 122, 255, 0.08);
+            background: rgba(13, 13, 13, 0.6);
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: #606060;
+        }
+
+        .contact-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form .btn-submit {
+            background: #2a7aff;
+            border: none;
+            color: #0a0a0a;
+            font-weight: 700;
+            font-size: 1.05rem;
+            padding: 0.9rem 2.5rem;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            align-self: flex-start;
+            letter-spacing: 0.5px;
+            border: 2px solid #2a7aff;
+            box-shadow: 0 4px 20px rgba(42, 122, 255, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-form .btn-submit::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: rotate(45deg) translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .contact-form .btn-submit:hover::before {
+            transform: rotate(45deg) translateX(100%);
+        }
+
+        .contact-form .btn-submit:hover {
+            background: #4a8aff;
+            transform: scale(1.02);
+            box-shadow: 0 8px 40px rgba(42, 122, 255, 0.2);
+        }
+
+        /* ===== CUSTOM OFFER - EMAIL REDIRECT SECTION ===== */
+        .custom-offer-section {
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 2px solid rgba(26, 58, 106, 0.2);
+        }
+
+        .custom-offer-section .offer-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .custom-offer-section .offer-title i {
+            color: #2a7aff;
+            margin-right: 10px;
+        }
+
+        .custom-offer-section .offer-desc {
+            color: #a0b8d0;
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .custom-offer-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #1a5ac0, #2a7aff);
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 1.05rem;
+            padding: 0.9rem 2.2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 20px rgba(42, 122, 255, 0.15);
+        }
+
+        .custom-offer-btn:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 40px rgba(42, 122, 255, 0.25);
+            background: linear-gradient(135deg, #2a7aff, #4a8aff);
+        }
+
+        .custom-offer-btn i {
+            font-size: 1.2rem;
+        }
+
+        /* ===== CONTACT INFO ===== */
+        .contact-info {
+            margin-top: 2rem;
+            color: #a0b8d0;
+            font-size: 0.98rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem 2.5rem;
+        }
+
+        .contact-info i {
+            color: #2a7aff;
+            margin-right: 8px;
+            width: 1.4rem;
+            transition: all 0.3s ease;
+        }
+
+        .contact-info span:hover i {
+            color: #4a8aff;
+            transform: scale(1.1);
+        }
+
+        .contact-info a {
+            color: #a0b8d0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info a:hover {
+            color: #4a8aff;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer-note {
+            margin-top: 3.5rem;
+            font-size: 0.95rem;
+            color: #808080;
+            border-top: 2px solid rgba(26, 58, 106, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+            letter-spacing: 0.2px;
+        }
+        .footer-note i {
+            color: #2a7aff;
+            margin: 0 4px;
+            transition: all 0.3s ease;
+        }
+        .footer-note i:hover {
+            color: #4a8aff;
+            transform: scale(1.2);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 650px) {
+            body {
+                padding: 1rem 0.8rem;
+            }
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            .nav-links {
+                gap: 0.3rem 1.2rem;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .about-wrapper {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 1.5rem;
+            }
+            .about-image {
+                width: 180px;
+                height: 180px;
+            }
+            .about-text h2 {
+                border-left: none;
+                padding-left: 0;
+                text-align: center;
+            }
+            .about-text p {
+                text-align: left;
+            }
+            .section-title {
+                font-size: 1.7rem;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .service-card .card-bottom .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+            .bundle-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-wrapper {
+                padding: 1.5rem;
+            }
+            .custom-offer-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .about-wrapper {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .about-image {
+                width: 200px;
+                height: 200px;
+            }
+            .about-text h2 {
+                text-align: center;
+                border-left: none;
+                padding-left: 0;
+            }
+            .about-text p {
+                text-align: left;
+            }
+            .services-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            }
+        }
+
+        ::selection {
+            background: #2a7aff;
+            color: #0a0a0a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== ANIMATED BACKGROUND ===== -->
+    <div class="bg-container">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+        <div class="orb orb-5"></div>
+    </div>
+    <div class="grid-overlay"></div>
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="container">
+
+        <!-- ===== NAVIGATION ===== -->
+        <nav class="navbar">
+            <a href="#home" class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-feather-alt"></i>
+                </div>
+                <div class="logo-text">Daniel<span>Joy</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- ===== HERO ===== -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Daniel O. Joy</h1>
+                <span class="tagline"><i class="fas fa-book-open" style="margin-right: 8px;"></i>Author Marketing Specialist</span>
+                <p>Helping authors bring their books to the world through social media, campaigns, audiobooks, trailers, and book clubs.</p>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ME ===== -->
+        <section id="about" class="about-section">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="https://www.image2url.com/r2/default/images/1781988567440-63ad3078-21a6-434e-b961-05d36b15a0b5.png" alt="Daniel O. Joy" />
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I'm Daniel O. Joy — a dedicated author marketing specialist with a passion for connecting great books with the right readers. With years of experience in the publishing industry, I've helped hundreds of authors grow their audience, boost sales, and build a lasting brand.</p>
+                    <p>My approach combines strategic campaign planning with creative content production. Whether it's a cinematic book trailer, a targeted reader outreach, or a full-scale social media launch, I tailor every service to fit your unique voice and goals.</p>
+                    <p>I believe every book deserves to be discovered — and I'm here to make that happen.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section id="services">
+            <h2 class="section-title"><i class="fas fa-cogs" style="margin-right: 14px; color: #2a7aff;"></i>My Services</h2>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="card-top">
+                        <div class="service-header">
+                            <i class="fas fa-film"></i>
+                            <h3>Book Trailers</h3>
+                        </div>
+                        <p>Professional video trailers with music, voiceover, and dynamic visuals.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check-circle"></i> Custom visuals</span>
+                            <span><i class="fas fa-check-circle"></i> Voiceover</span>
+                        </div>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="pricing-grid">
+                            <div class="pricing-item"><span class="plan">Basic (30–45s)</span><span class="price">$150</span></div>
+                            <div class="pricing-item"><span class="plan">Standard (60s)</span><span class="price">$250</span></div>
+                            <div class="pricing-item"><span class="plan">Premium (90s+)</span><span class="price">$400</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-top">
+                        <div class="service-header">
+                            <i class="fas fa-microphone-alt"></i>
+                            <h3>Audiobook Production</h3>
+                        </div>
+                        <p>Full narration, editing, and mastering — ACX-compliant delivery.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check-circle"></i> Pro narration</span>
+                            <span><i class="fas fa-check-circle"></i> Editing &amp; mastering</span>
+                        </div>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="pricing-grid single">
+                            <div class="pricing-item"><span class="plan">Narration &amp; Production</span><span class="price">Starting at $1599</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-top">
+                        <div class="service-header">
+                            <i class="fas fa-bullhorn"></i>
+                            <h3>Reader Outreach</h3>
+                        </div>
+                        <p>Targeted campaigns connecting your book with the right readers.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check-circle"></i> Targeted lists</span>
+                            <span><i class="fas fa-check-circle"></i> Review outreach</span>
+                        </div>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="pricing-grid">
+                            <div class="pricing-item"><span class="plan">Starter</span><span class="price">$150</span></div>
+                            <div class="pricing-item"><span class="plan">Standard</span><span class="price">$300</span></div>
+                            <div class="pricing-item"><span class="plan">Premium</span><span class="price">$500</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-top">
+                        <div class="service-header">
+                            <i class="fas fa-users"></i>
+                            <h3>Book Club Registration</h3>
+                        </div>
+                        <p>Get your book featured in active book clubs that match your genre.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check-circle"></i> Genre-matched</span>
+                            <span><i class="fas fa-check-circle"></i> Reader engagement</span>
+                        </div>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="pricing-grid">
+                            <div class="pricing-item"><span class="plan">5 Clubs</span><span class="price">$255</span></div>
+                            <div class="pricing-item"><span class="plan">10 Clubs</span><span class="price">$500</span></div>
+                            <div class="pricing-item"><span class="plan">20 Clubs</span><span class="price">$1000</span></div>
+                            <div class="pricing-item"><span class="plan">50 Clubs</span><span class="price">$2000</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-top">
+                        <div class="service-header">
+                            <i class="fas fa-share-alt"></i>
+                            <h3>Social Media Services</h3>
+                        </div>
+                        <p>Build your author platform with professional management and content.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check-circle"></i> Profile optimization</span>
+                            <span><i class="fas fa-check-circle"></i> Custom content</span>
+                        </div>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="pricing-grid">
+                            <div class="pricing-item"><span class="plan">Setup &amp; Optimization</span><span class="price">$110</span></div>
+                            <div class="pricing-item"><span class="plan">Monthly Management</span><span class="price">$200/mo</span></div>
+                            <div class="pricing-item"><span class="plan">Content (10 posts)</span><span class="price">$150</span></div>
+                            <div class="pricing-item"><span class="plan">Content (30 posts)</span><span class="price">$350</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BUNDLE PACKAGES -->
+            <div class="bundle-section">
+                <h3 class="section-subtitle"><i class="fas fa-gift"></i> Bundle Packages</h3>
+                <div class="bundle-grid">
+                    <div class="bundle-card">
+                        <div class="bundle-name">Author Starter</div>
+                        <div class="bundle-price-tag">$550</div>
+                        <ul>
+                            <li>Social Media Setup</li>
+                            <li>Basic Book Trailer</li>
+                            <li>5 Book Club Registrations</li>
+                        </ul>
+                        <span class="bundle-badge">Best value</span>
+                    </div>
+                    <div class="bundle-card">
+                        <div class="bundle-name">Author Growth</div>
+                        <div class="bundle-price-tag">$1000</div>
+                        <ul>
+                            <li>Standard Book Trailer</li>
+                            <li>Standard Reader Outreach</li>
+                            <li>10 Book Club Registrations</li>
+                            <li>Social Media Optimization</li>
+                        </ul>
+                        <span class="bundle-badge">Popular</span>
+                    </div>
+                    <div class="bundle-card">
+                        <div class="bundle-name">Author Premium</div>
+                        <div class="bundle-price-tag">$900</div>
+                        <ul>
+                            <li>Premium Cinematic Trailer</li>
+                            <li>Premium Reader Outreach</li>
+                            <li>20 Book Club Registrations</li>
+                            <li>Social Setup &amp; Content Package</li>
+                        </ul>
+                        <span class="bundle-badge">Full service</span>
+                    </div>
+                </div>
+                <div class="custom-note">
+                    <i class="fas fa-pen-fancy" style="margin-right: 10px;"></i> Custom packages available — tailored to your genre, goals &amp; audience.
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PORTFOLIO ===== -->
+        <section id="portfolio">
+            <h2 class="section-title"><i class="fas fa-images" style="margin-right: 14px; color: #2a7aff;"></i>Portfolio</h2>
+            <p style="color: #a0b8d0; margin-bottom: 1.5rem; font-size: 1rem;">Samples of my work — all projects are currently under development. Check back soon!</p>
+
+            <div class="portfolio-grid">
+
+                <div class="portfolio-item">
+                    <span class="portfolio-badge"><i class="fas fa-clock"></i> Coming Soon</span>
+                    <div class="portfolio-header">
+                        <i class="fas fa-film"></i>
+                        <h3>Book Trailer Samples</h3>
+                    </div>
+                    <div class="portfolio-body">
+                        <div class="soon-icon"><i class="fas fa-cog"></i></div>
+                        <div class="soon-text">Under <span>Development</span></div>
+                        <div class="soon-sub">Cinematic trailers coming soon</div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <span class="portfolio-badge"><i class="fas fa-clock"></i> Coming Soon</span>
+                    <div class="portfolio-header">
+                        <i class="fas fa-microphone-alt"></i>
+                        <h3>Audiobook Samples</h3>
+                    </div>
+                    <div class="portfolio-body">
+                        <div class="soon-icon"><i class="fas fa-cog"></i></div>
+                        <div class="soon-text">Under <span>Development</span></div>
+                        <div class="soon-sub">Narration previews coming soon</div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <span class="portfolio-badge"><i class="fas fa-clock"></i> Coming Soon</span>
+                    <div class="portfolio-header">
+                        <i class="fas fa-bullhorn"></i>
+                        <h3>Outreach Campaigns</h3>
+                    </div>
+                    <div class="portfolio-body">
+                        <div class="soon-icon"><i class="fas fa-cog"></i></div>
+                        <div class="soon-text">Under <span>Development</span></div>
+                        <div class="soon-sub">Campaign case studies coming soon</div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <span class="portfolio-badge"><i class="fas fa-clock"></i> Coming Soon</span>
+                    <div class="portfolio-header">
+                        <i class="fas fa-users"></i>
+                        <h3>Book Club Features</h3>
+                    </div>
+                    <div class="portfolio-body">
+                        <div class="soon-icon"><i class="fas fa-cog"></i></div>
+                        <div class="soon-text">Under <span>Development</span></div>
+                        <div class="soon-sub">Club features &amp; testimonials coming soon</div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <span class="portfolio-badge"><i class="fas fa-clock"></i> Coming Soon</span>
+                    <div class="portfolio-header">
+                        <i class="fas fa-share-alt"></i>
+                        <h3>Social Media Work</h3>
+                    </div>
+                    <div class="portfolio-body">
+                        <div class="soon-icon"><i class="fas fa-cog"></i></div>
+                        <div class="soon-text">Under <span>Development</span></div>
+                        <div class="soon-sub">Content samples &amp; campaigns coming soon</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contact">
+            <h2 class="section-title"><i class="fas fa-envelope" style="margin-right: 14px; color: #2a7aff;"></i>Contact Me</h2>
+
+            <div class="contact-wrapper">
+
+                <!-- CONTACT FORM -->
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-row">
+                        <div>
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your name" required />
+                        </div>
+                        <div>
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="you@example.com" required />
+                        </div>
+                    </div>
+                    <div>
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="How can I help?" />
+                    </div>
+                    <div>
+                        <label for="message">Your Message</label>
+                        <textarea id="message" placeholder="Tell me about your book, goals, or any questions..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fas fa-paper-plane" style="margin-right: 10px;"></i>Send Message</button>
+                </form>
+
+                <!-- ===== CUSTOM OFFER - EMAIL REDIRECT SECTION ===== -->
+                <div class="custom-offer-section">
+                    <div class="offer-title">
+                        <i class="fas fa-star"></i> Custom Offer
+                    </div>
+                    <div class="offer-desc">
+                        Email Me
+                    </div>
+
+                    <a href="mailto:daniel@danielojoy.com?subject=Custom%20Offer%20Inquiry%20-%20Book%20Marketing%20Services" class="custom-offer-btn">
+                        <i class="fas fa-envelope"></i>
+                        Custom Offer
+                    </a>
+                </div>
+
+                <!-- CONTACT INFO -->
+                <div class="contact-info">
+                    <span><i class="fas fa-envelope"></i> <a href="mailto:daniel@danielojoy.com">daniel@danielojoy.com</a></span>
+                    <span><i class="fas fa-phone-alt"></i> <a href="tel:+16727674431">+1 672 767 4431</a></span>
+                    <span><i class="fas fa-globe"></i> danielojoy.com</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-note">
+            <i class="fas fa-crown"></i> Daniel O. Joy · Author Marketing Specialist ·
+            <i class="fas fa-heart" style="color: #2a7aff;"></i> 2026
+        </div>
+
+    </div>
+
+</body>
+</html>
